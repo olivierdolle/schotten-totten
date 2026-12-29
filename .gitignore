@@ -4,3 +4,7 @@
 .venv/
 
 **/__pycache__/
+
+# local Claude Code setup
+.claude/
+CLAUDE.md
