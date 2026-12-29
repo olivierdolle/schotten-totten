@@ -40,14 +40,14 @@ def build_triplet(cards: list[Card]) -> Triplet:
         return Triplet(total, Figure.TRIPLE)
 
     if all(card.color == cards_[0].color for card in cards_):
-        if (cards_[2].value - cards[1].value == 1) and (
+        if (cards_[2].value - cards_[1].value == 1) and (
             cards_[1].value - cards_[0].value == 1
         ):
             return Triplet(total, Figure.FLUSH)
 
         return Triplet(total, Figure.COLOR)
 
-    if (cards_[2].value - cards[1].value == 1) and (
+    if (cards_[2].value - cards_[1].value == 1) and (
         cards_[1].value - cards_[0].value == 1
     ):
         return Triplet(total, Figure.SUITE)

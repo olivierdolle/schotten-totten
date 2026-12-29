@@ -1,3 +1,5 @@
+from itertools import permutations
+
 import pytest
 
 from .card import Card, Value
@@ -7,6 +9,20 @@ from .triplet import Figure, Triplet, build_triplet
 
 def test_figures_are_comparable():
     assert isinstance(Figure.COLOR > Figure.NULL, bool)
+
+
+@pytest.mark.parametrize(
+    "colors, expected_figure",
+    (
+        ((Color.RED, Color.RED, Color.RED), Figure.FLUSH),
+        ((Color.RED, Color.YELLOW, Color.BLUE), Figure.SUITE),
+    ),
+)
+@pytest.mark.parametrize("values", list(permutations((Value.ONE, Value.TWO, Value.THREE))))
+def test_build_triplet_ignores_play_order(values, colors, expected_figure):
+    cards = [Card(color, value) for color, value in zip(colors, values, strict=True)]
+
+    assert build_triplet(cards).figure == expected_figure
 
 
 @pytest.mark.parametrize(
