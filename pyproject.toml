@@ -9,6 +9,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+    "prek",
     "pytest",
     "pytest-cov",
     "ruff",

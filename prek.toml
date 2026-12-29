@@ -1,0 +1,9 @@
+# Run `uv run prek install` once to enable these checks on commit.
+# The hooks run the tools from uv.lock, so they match CI.
+
+[[repos]]
+repo = "local"
+hooks = [
+    { id = "ruff-check", name = "ruff check", language = "system", entry = "uv run ruff check --force-exclude", types_or = ["python", "pyi"] },
+    { id = "ty-check", name = "ty check", language = "system", entry = "uv run ty check", types_or = ["python", "pyi"], pass_filenames = false },
+]
