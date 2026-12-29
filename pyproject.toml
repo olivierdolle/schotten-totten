@@ -1,0 +1,16 @@
+[project]
+name = "schotten-totten"
+version = "0.1.0"
+readme = "README.md"
+requires-python = "==3.10.*"
+dependencies = [
+    "numpy",
+]
+
+[dependency-groups]
+dev = [
+    "mypy",
+    "pylint",
+    "pytest",
+    "pytest-cov",
+]
