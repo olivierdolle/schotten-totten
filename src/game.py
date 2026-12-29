@@ -68,7 +68,7 @@ class Game:
                 return "player_1"
 
             if stone_ownership.count("player_2") == 5:
-                print("Player 11 wins")
+                print("Player 2 wins")
                 print("|".join(stone_ownership))
                 return "player_2"
 
