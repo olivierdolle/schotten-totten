@@ -21,5 +21,7 @@ jobs:
       run: uv sync --locked
     - name: Lint with pylint
       run: uv run pylint $(git ls-files '*.py')
+    - name: Type check with ty
+      run: uv run ty check
     - name: Test with pytest
       run: uv run pytest
