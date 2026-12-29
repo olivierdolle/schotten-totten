@@ -17,6 +17,7 @@ class Game:
         print("Starting a new game")
         for i in range(2 * 6):
             card = self.deck.draw()
+            assert card is not None  # a new deck covers the initial deal
 
             if i % 2 == 0:
                 player_1.cards.append(card)
