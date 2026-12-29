@@ -2,7 +2,7 @@ import pytest
 
 from .card import Card, Value
 from .color import Color
-from .triplet import build_triplet, Figure, Triplet
+from .triplet import Figure, Triplet, build_triplet
 
 
 def test_figures_are_comparable():

@@ -1,6 +1,5 @@
 from dataclasses import dataclass
 from enum import IntEnum
-from typing import List
 
 from .card import Card
 
@@ -32,7 +31,7 @@ class Triplet:
         )
 
 
-def build_triplet(cards: List[Card]) -> Triplet:
+def build_triplet(cards: list[Card]) -> Triplet:
     cards_ = sorted(cards)
 
     total = sum(card.value for card in cards_)

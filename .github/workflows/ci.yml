@@ -19,8 +19,8 @@ jobs:
       uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
     - name: Install dependencies
       run: uv sync --locked
-    - name: Lint with pylint
-      run: uv run pylint $(git ls-files '*.py')
+    - name: Lint with ruff
+      run: uv run ruff check --output-format=github
     - name: Type check with ty
       run: uv run ty check
     - name: Test with pytest

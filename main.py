@@ -1,4 +1,4 @@
-from src import Player, Game
+from src import Game, Player
 
 if __name__ == "__main__":
     game = Game()

@@ -2,6 +2,7 @@
     "recommendations": [
         "ms-python.python",
         "ms-python.debugpy",
-        "astral-sh.ty"
+        "astral-sh.ty",
+        "charliermarsh.ruff"
     ]
 }

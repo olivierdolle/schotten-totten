@@ -8,7 +8,7 @@ from .policy import RandomPolicy
 class Player:
     name: str
     cards: list[Card] = field(default_factory=list)
-    policy: RandomPolicy = RandomPolicy()
+    policy: RandomPolicy = field(default_factory=RandomPolicy)
 
     def get_move(self, state):
         return self.policy.apply(self.cards, state)

@@ -9,8 +9,24 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "pylint",
     "pytest",
     "pytest-cov",
+    "ruff",
     "ty",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+preview = true  # needed to select rules by category
+select = [
+    # ruff's default categories
+    "correctness",
+    "suspicious",
+    "complexity",
+    "performance",
+    "style",
+    # part of the "formatting" category, which is otherwise left out
+    "line-too-long",
 ]
