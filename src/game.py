@@ -1,5 +1,3 @@
-from typing import Optional, Union
-
 import numpy as np
 
 from .border_stone import BorderStone
@@ -52,7 +50,7 @@ class Game:
 
     def step(
         self, player: str, card: Card, stone_index: int
-    ) -> Optional[Union[Card, str]]:
+    ) -> Card | str | None:
         owner = self.border_stones[stone_index].add_card(player, card)
 
         if owner is not None:

@@ -1,5 +1,3 @@
-from typing import Optional
-
 from .card import Card
 from .triplet import build_triplet
 
@@ -18,7 +16,7 @@ class BorderStone:
 
         return len(current_player) < 3
 
-    def add_card(self, player: str, card: Card) -> Optional[str]:
+    def add_card(self, player: str, card: Card) -> str | None:
         if self.can_add_card(player):
             getattr(self, player).append(card)
         else:

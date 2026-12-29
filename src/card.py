@@ -1,5 +1,6 @@
 from dataclasses import dataclass
 from enum import IntEnum
+
 from .color import Color
 
 
@@ -24,10 +25,10 @@ class Card:
     def __eq__(self, other) -> bool:
         return self.value == other.value and self.color == other.color
 
-    def __lt__(self, other: "Card") -> bool:
+    def __lt__(self, other: Card) -> bool:
         return self.value < other.value
 
-    def __gt__(self, other: "Card") -> bool:
+    def __gt__(self, other: Card) -> bool:
         return self.value > other.value
 
     def get_state(self) -> tuple[int, int]:

@@ -1,5 +1,4 @@
 from random import shuffle
-from typing import Optional
 
 from .card import Card, Value
 from .color import Color
@@ -23,7 +22,7 @@ class Deck:
         print(f"Number of cards in deck: {len(cards)}")
         return cards
 
-    def draw(self) -> Optional[Card]:
+    def draw(self) -> Card | None:
         if len(self.cards) > 0:
             return self.cards.pop()
 
